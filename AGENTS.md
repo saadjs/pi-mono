@@ -88,10 +88,8 @@ tmux kill-session -t pi-test
 ```
 
 ## Style
-- Keep answers short and concise
 - No emojis in commits, issues, PR comments, or code
-- No fluff or cheerful filler text
-- Technical prose only, be kind but direct (e.g., "Thanks @user" not "Thanks so much @user!")
+- In issue and PR comments, explain the relevant change and evidence to the maintainer. Leave out internal troubleshooting notes.
 
 ## Changelog
 Location: `packages/*/CHANGELOG.md` (each package has its own)
@@ -144,7 +142,7 @@ Create provider file exporting:
 ### 5. Tests (`packages/ai/test/`)
 Add provider to: `stream.test.ts`, `tokens.test.ts`, `abort.test.ts`, `empty.test.ts`, `context-overflow.test.ts`, `image-limits.test.ts`, `unicode-surrogate.test.ts`, `tool-call-without-result.test.ts`, `image-tool-result.test.ts`, `total-tokens.test.ts`, `cross-provider-handoff.test.ts`.
 
-For `cross-provider-handoff.test.ts`, add at least one provider/model pair. If the provider exposes multiple model families (for example GPT and Claude), add at least one pair per family.
+For `cross-provider-handoff.test.ts`, add at least one provider/model pair. If the provider exposes multiple model families, add at least one pair per family.
 
 For non-standard auth, create utility (e.g., `bedrock-utils.ts`) with credential detection.
 
